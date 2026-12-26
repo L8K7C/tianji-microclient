@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <AssemblyName>Tianji.Core</AssemblyName>
+    <RootNamespace>Tianji</RootNamespace>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Tianji/Core/Behavior/BadgeLayout.cs" />
+    <Compile Include="Tianji/Core/Behavior/BattleReportLayout.cs" />
+    <Compile Include="Tianji/Core/Behavior/CardBadgeLayout.cs" />
+    <Compile Include="Tianji/Core/Behavior/ClickGuard.cs" />
+    <Compile Include="Tianji/Core/Behavior/DpiPolicy.cs" />
+    <Compile Include="Tianji/Core/Behavior/ImageScalePolicy.cs" />
+    <Compile Include="Tianji/Core/Behavior/LineupGridLayout.cs" />
+    <Compile Include="Tianji/Core/Behavior/MarkTipParser.cs" />
+    <Compile Include="Tianji/Core/Behavior/RepaintPolicy.cs" />
+    <Compile Include="Tianji/Core/Behavior/SnapPolicy.cs" />
+    <Compile Include="Tianji/Core/Behavior/TipWrap.cs" />
+    <Compile Include="Tianji/Core/Behavior/TransientStatusNotice.cs" />
+    <Compile Include="Tianji/Core/Behavior/UiHeartbeatWindow.cs" />
+    <Compile Include="Tianji/Core/Behavior/UiWorkMeter.cs" />
+    <Compile Include="Tianji/Core/Behavior/WorkspaceCardLayout.cs" />
+    <Compile Include="Tianji/Core/Combat/BudPolicy.cs" />
+    <Compile Include="Tianji/Core/Combat/ContinuationActionEvidence.cs" />
+    <Compile Include="Tianji/Core/Combat/CounterValueText.cs" />
+    <Compile Include="Tianji/Core/Combat/GangQiPolicy.cs" />
+    <Compile Include="Tianji/Core/Combat/LayerPolicy.cs" />
+    <Compile Include="Tianji/Core/Combat/MarkIconRetryGate.cs" />
+    <Compile Include="Tianji/Core/Combat/TalentPolicy.cs" />
+    <Compile Include="Tianji/Core/Combat/TimeWheelProgress.cs" />
+    <Compile Include="Tianji/Core/Combat/YakRageEvidence.cs" />
+  </ItemGroup>
+</Project>
